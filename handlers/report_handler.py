@@ -22,6 +22,10 @@ def log_report_record(user_id, reason, operator):
 
 async def handle_report_command(message_text, user_id, group_id, websocket):
     """处理举报命令"""
+
+
+    seed(int(time.time()) ^ 1145141919810)
+    time.sleep(randint(2, 4))
     # 新增：冷却时间检查
     current_time = time.time()
     last_time = _last_report_time.get(user_id)

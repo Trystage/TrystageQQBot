@@ -5,6 +5,10 @@ from utils.websocket_utils import send_message
 
 async def handle_add_group_command(message_text, user_id, group_id, message_type, websocket):
     """处理添加群组ID命令"""
+
+    seed(int(time.time()) ^ 1145141919810)
+    time.sleep(randint(2, 4))
+
     # 检查用户是否在管理员群或测试群
     is_admin_or_test_group = group_id == ADMIN_GROUP_ID or group_id == TEST_GROUP_ID or user_id in SUPER_USER
 

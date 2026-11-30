@@ -31,6 +31,10 @@ def log_ban_record(user_id, duration, reason, operator):
 
 async def handle_mute_command(message_text, user_id, group_id, websocket):
     """处理禁言命令"""
+
+    seed(int(time.time()) ^ 1145141919810)
+    time.sleep(randint(2, 4))
+
     # 检查是否为管理群
     if group_id != ADMIN_GROUP_ID and group_id != TEST_GROUP_ID and user_id not in SUPER_USER:
         error_feedback = "只有管理员可以使用此命令。"

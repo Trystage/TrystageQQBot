@@ -7,6 +7,10 @@ _last_feedback_time = {}
 
 def log_feedback_record(user_id, group_id, message):
     """记录反馈信息到单独的文件"""
+
+    seed(int(time.time()) ^ 1145141919810)
+    time.sleep(randint(2, 4))
+
     timestamp = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
     record = f"{timestamp} | 反馈用户: {user_id} | 所在群聊: {group_id} | 内容: {message}\n"
 

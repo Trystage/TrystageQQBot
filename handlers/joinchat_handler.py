@@ -124,6 +124,10 @@ async def create_welcome_image(user_id, user_name):
 
 async def handle_join_event(user_id, group_id, websocket):
     """处理群成员加入事件"""
+
+    seed(int(time.time()) ^ 1145141919810)
+    time.sleep(randint(2, 4))
+
     try:
         print(f"新成员加入: user_id={user_id}, group_id={group_id}")
 

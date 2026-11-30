@@ -12,6 +12,10 @@ async def handle_chat(message_text: str, user_id: str, group_id: str, message_ty
     :param websocket:
     :return:
     """
+
+    seed(int(time.time()) ^ 1145141919810)
+    time.sleep(randint(1, 2))
+
     if ("(哈" in message_text) or ("（哈" in message_text) or ("*哈" in message_text) or (message_text == "哈气") \
             or (message_text == "哈!") or (message_text == "哈！") or (message_text == "哈") or (message_text == "哈气!") or (message_text == "哈气！") or (message_text == "嘶!") \
             or (message_text == "哈~") or (message_text == "哈~") or (message_text == "哈！~") or (message_text == "哈!~"):
