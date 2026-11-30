@@ -2,6 +2,8 @@ import os
 from datetime import datetime
 from utils.websocket_utils import send_message
 from config import TARGET_GROUP_ID, ADMIN_GROUP_ID, TEST_GROUP_ID, LOGS_DIR, SUPER_USER
+
+from random import randint,seed
 import time
 _last_feedback_time = {}
 

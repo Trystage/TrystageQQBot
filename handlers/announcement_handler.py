@@ -1,6 +1,8 @@
 from utils.websocket_utils import send_message
 from config import TARGET_GROUP_ID, ADMIN_GROUP_ID, TEST_GROUP_ID, SUPER_USER
 
+from random import randint,seed
+import time
 
 async def handle_announce_command(message_text, user_id, group_id, websocket):
     """处理公告命令"""

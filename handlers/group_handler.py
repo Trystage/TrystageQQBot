@@ -2,6 +2,8 @@ from config import ADMIN_GROUP_ID, TEST_GROUP_ID, GROUP_IDS, SUPER_USER
 from utils.file_utils import FileUtils
 from utils.websocket_utils import send_message
 
+from random import randint,seed
+import time
 
 async def handle_add_group_command(message_text, user_id, group_id, message_type, websocket):
     """处理添加群组ID命令"""

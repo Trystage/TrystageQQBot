@@ -1,5 +1,7 @@
 from config import ADMIN_GROUP_ID, TEST_GROUP_ID, SUPER_USER
 
+from random import randint,seed
+import time
 
 async def handle_help_command(message_text, user_id, group_id, message_type):
     """处理帮助命令"""

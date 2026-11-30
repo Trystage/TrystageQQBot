@@ -3,6 +3,7 @@ import aiohttp
 import io
 from PIL import Image, ImageDraw, ImageFont
 from io import BytesIO
+from random import randint,seed
 import time
 from datetime import datetime
 from utils.websocket_utils import send_message

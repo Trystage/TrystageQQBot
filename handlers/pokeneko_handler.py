@@ -2,6 +2,8 @@ from config import SUPER_USER, POKE_SU_ANS, POKE_ANS
 from utils.misc_utils import dice
 from utils.websocket_utils import send_message
 
+from random import randint,seed
+import time
 async def handle_poke_neko(group_id, user_id, target_id, websocket):
 
     seed(int(time.time()) ^ 1145141919810)

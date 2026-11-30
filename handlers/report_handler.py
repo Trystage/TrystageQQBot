@@ -3,8 +3,9 @@ import os
 from datetime import datetime
 from utils.websocket_utils import send_message, extract_qq
 from config import TARGET_GROUP_ID, ADMIN_GROUP_ID, TEST_GROUP_ID, LOGS_DIR
-import time
 
+from random import randint,seed
+import time
 _last_report_time = {}
 
 def log_report_record(user_id, reason, operator):

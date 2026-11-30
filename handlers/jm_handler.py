@@ -1,4 +1,7 @@
 from modules.jm.handler import handle_jm, handle_jmzip
+
+from random import randint,seed
+import time
 async def handle_jm_command(message_text: str, user_id: str, group_id: str, message_type: str, websocket):
     """处理jm命令 - NapCat版本"""
 

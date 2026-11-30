@@ -1,6 +1,8 @@
 from utils.misc_utils import dice
 from utils.websocket_utils import send_message
 
+from random import randint,seed
+import time
 
 async def handle_chat(message_text: str, user_id: str, group_id: str, message_type: str, websocket):
     """
